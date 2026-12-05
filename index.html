@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gauri Shinde — UI/UX Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of Gauri Shinde, a UI/UX Designer crafting intuitive interfaces, website redesigns, UX case studies, and graphic campaigns."
+    />
+    <link rel="canonical" href="https://gauridesignportfolio.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://gauridesignportfolio.com/" />
+    <meta property="og:title" content="Gauri Shinde — UI/UX Designer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Gauri Shinde, a UI/UX Designer crafting intuitive interfaces, website redesigns, UX case studies, and graphic campaigns."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Top Scroll Progress Bar -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Ambient Cursor Spotlight -->
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <!-- Floating Glassmorphic Pill Navbar -->
+    <header class="site-header" id="siteHeader">
+      <nav class="nav-pill" aria-label="Primary Navigation">
+        <a href="#top" class="nav-brand">
+          <span class="nav-brand__dot" aria-hidden="true"></span>
+          <span>Gauri Shinde</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#ui-ux" data-nav="ui-ux">UI/UX Design</a></li>
+          <li><a href="#graphic-design" data-nav="graphic-design">Graphic Design</a></li>
+          <li><a href="#skills" data-nav="skills">Skills</a></li>
+          <li><a href="#resume" data-nav="resume">Resume</a></li>
+          <li><a href="#contact" data-nav="contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- =====================================================
+           HERO SECTION (Dark Obsidian / Charcoal)
+      ====================================================== -->
+      <section class="hero section-dark" id="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-orb hero-orb--1" data-parallax="0.18"></div>
+          <div class="hero-orb hero-orb--2" data-parallax="-0.14"></div>
+          <div class="hero-grid"></div>
+        </div>
+
+        <div class="container hero-layout">
+          <div class="hero-content">
+            <div class="eyebrow-pill reveal" style="--delay: 0ms">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span id="heroTagline">GAURI SHINDE · UI/UX DESIGNER</span>
+            </div>
+
+            <h1 class="hero-title reveal" style="--delay: 90ms">
+              UI/UX <span class="text-gradient">Designer</span>
+            </h1>
+
+            <p class="hero-bio reveal" style="--delay: 180ms" id="heroBio">
+              I’m Gauri Shinde, a UI/UX designer focused on thoughtful digital experiences, clear
+              information architecture, and refined visual systems that make products feel intuitive,
+              polished, and memorable.
+            </p>
+
+            <div class="hero-meta reveal" style="--delay: 250ms">
+              <span class="meta-chip">
+                <span class="meta-chip__dot" aria-hidden="true"></span>
+                <span id="heroExperience">2+ Years of hands-on design experience</span>
+              </span>
+              <span class="meta-chip meta-chip--subtle">Open to UI/UX roles &amp; collaborations</span>
+            </div>
+
+            <div class="hero-actions reveal" style="--delay: 320ms">
+              <a href="#ui-ux" class="btn btn-light magnetic">
+                <span>Explore UI/UX Work</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path
+                    d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a href="#graphic-design" class="btn btn-glass magnetic">
+                <span>Graphic Work</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-snapshot reveal" style="--delay: 220ms">
+            <div class="snapshot-card tilt-card" data-tilt>
+              <div class="snapshot-card__header">
+                <span class="snapshot-eyebrow">PORTFOLIO SNAPSHOT</span>
+                <span class="snapshot-spark" aria-hidden="true">✦</span>
+              </div>
+              <h2 class="snapshot-heading" id="snapshotSummary">
+                A curated look at my interface design, website redesigns, case-study thinking,
+                graphic campaigns, and visual direction.
+              </h2>
+              <div class="snapshot-metrics" id="snapshotMetrics"></div>
+              <div class="snapshot-footer">
+                <span>Scroll to explore</span>
+                <span class="scroll-cue" aria-hidden="true">↓</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           KINETIC MARQUEE STRIP
+      ====================================================== -->
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack"></div>
+      </div>
+
+      <!-- =====================================================
+           SECTION 1: UI/UX DESIGN
+      ====================================================== -->
+      <section class="section section-light" id="ui-ux">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-header__left">
+              <div class="eyebrow reveal">
+                <span class="eyebrow__dot"></span>
+                <span>01 · UI/UX DESIGN</span>
+              </div>
+              <h2 class="section-title reveal" style="--delay: 80ms">
+                Digital experiences shaped with clarity and purpose.
+              </h2>
+            </div>
+            <p class="section-subcopy reveal" style="--delay: 140ms">
+              I approach product design through structure, usability, visual hierarchy, and careful
+              interaction detail—so every screen feels intuitive and considered.
+            </p>
+          </div>
+
+          <!-- Bento Grid of UI/UX Projects -->
+          <div class="bento-grid" id="uiuxGrid"></div>
+
+          <!-- Interactive Design Method Strip -->
+          <div class="method-panel reveal" style="--delay: 160ms">
+            <div class="method-panel__head">
+              <div>
+                <span class="card-eyebrow">MY DESIGN METHOD</span>
+                <h3 class="method-panel__title">Problem → Flow → Interface → Reflection</h3>
+              </div>
+              <p class="method-panel__note">
+                Click any stage to inspect how I move from ambiguity to shipped craft.
+              </p>
+            </div>
+            <div class="method-steps" id="methodSteps" role="tablist" aria-label="Design Method"></div>
+            <div class="method-detail" id="methodDetail" role="tabpanel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           SECTION 2: GRAPHIC DESIGN
+      ====================================================== -->
+      <section class="section section-dark" id="graphic-design">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-header__left">
+              <div class="eyebrow eyebrow--light reveal">
+                <span class="eyebrow__dot"></span>
+                <span>02 · GRAPHIC DESIGN</span>
+              </div>
+              <h2 class="section-title section-title--light reveal" style="--delay: 80ms">
+                Campaign graphics with strong visual direction.
+              </h2>
+            </div>
+            <p class="section-subcopy section-subcopy--light reveal" style="--delay: 140ms">
+              A selection of poster concepts, social media visuals, and print-ready PDF explorations
+              built with contrast, rhythm, and composition.
+            </p>
+          </div>
+
+          <!-- Interactive Category Filter -->
+          <div class="filter-bar reveal" style="--delay: 120ms" id="graphicFilters" role="tablist"></div>
+
+          <!-- Graphic Design Grid -->
+          <div class="graphic-grid" id="graphicGrid"></div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           SECTION 3: DESIGN CAPABILITIES / SKILLS
+      ====================================================== -->
+      <section class="section section-white" id="skills">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-header__left">
+              <div class="eyebrow reveal">
+                <span class="eyebrow__dot"></span>
+                <span>03 · DESIGN CAPABILITIES</span>
+              </div>
+              <h2 class="section-title reveal" style="--delay: 80ms">
+                A versatile practice, grounded in thoughtful execution.
+              </h2>
+            </div>
+            <div class="header-right-stack reveal" style="--delay: 120ms">
+              <span class="counter-pill">03 CAPABILITY AREAS</span>
+              <p class="section-subcopy">
+                Structured thinking, polished interface craft, and a clear visual point of view
+                across every stage of design.
+              </p>
+            </div>
+          </div>
+
+          <div class="capabilities-grid" id="capabilitiesGrid"></div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           SECTION 4: ABOUT & RESUME
+      ====================================================== -->
+      <section class="section section-stone" id="resume">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-header__left">
+              <div class="eyebrow reveal">
+                <span class="eyebrow__dot"></span>
+                <span>04 · ABOUT &amp; RESUME</span>
+              </div>
+              <h2 class="section-title reveal" style="--delay: 80ms">
+                A designer profile built around clarity, craft, and communication.
+              </h2>
+            </div>
+            <p class="section-subcopy reveal" style="--delay: 140ms">
+              My work brings together UI/UX thinking, graphic design, visual hierarchy, and
+              presentation quality for digital and brand-facing products.
+            </p>
+          </div>
+
+          <div class="resume-grid">
+            <article class="resume-card resume-card--profile tilt-card reveal" data-tilt>
+              <span class="card-eyebrow card-eyebrow--light">PROFILE</span>
+              <h3>UI/UX Designer</h3>
+              <p>
+                I design user-friendly interfaces, redesigned website experiences, interactive
+                prototypes, and visual communication systems with a clean, thoughtful presentation
+                style.
+              </p>
+              <a
+                href="#"
+                id="resumeBtn"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-light magnetic"
+              >
+                <span>View Resume (PDF)</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path
+                    d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </article>
+
+            <article class="resume-card resume-card--white reveal" style="--delay: 90ms">
+              <span class="card-eyebrow">CORE STRENGTHS</span>
+              <h3>What I bring</h3>
+              <ul class="strength-list" id="strengthList"></ul>
+            </article>
+
+            <article class="resume-card resume-card--white reveal" style="--delay: 180ms">
+              <span class="card-eyebrow">DESIGN TOOLS</span>
+              <h3>Tools I use</h3>
+              <div class="tools-list" id="toolsList"></div>
+              <p class="tools-note">
+                Moving seamlessly from early wireframes and layouts to interactive prototypes and
+                polished visual outputs.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           SECTION 5: CONTACT & FOOTER
+      ====================================================== -->
+      <section class="section section-slate" id="contact">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-copy">
+              <div class="eyebrow eyebrow--light reveal">
+                <span class="eyebrow__dot"></span>
+                <span>05 · WORK WITH ME</span>
+              </div>
+              <h2 class="section-title section-title--light reveal" style="--delay: 80ms">
+                Let’s create thoughtful design together.
+              </h2>
+              <p class="section-subcopy section-subcopy--light reveal" style="--delay: 140ms">
+                If you’re looking for a UI/UX designer who can bring structure, polish, and visual
+                clarity to your product, redesign, or brand communication, I’d love to connect.
+              </p>
+            </div>
+
+            <div class="contact-card tilt-card reveal" data-tilt style="--delay: 160ms">
+              <h3>Get in touch</h3>
+              <p>
+                Reach out to discuss UI/UX roles, product design projects, portfolio reviews, or
+                design collaborations.
+              </p>
+
+              <div class="contact-links">
+                <a href="mailto:gourishinde1489@gmail.com" id="emailLink" class="contact-pill">
+                  <span class="contact-pill__badge">Email me</span>
+                  <span id="emailText">gourishinde1489@gmail.com</span>
+                </a>
+
+                <div class="contact-actions">
+                  <a
+                    href="#"
+                    id="linkedinLink"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-light magnetic"
+                  >
+                    <span>LinkedIn Profile</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path
+                        d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="#"
+                    id="githubLink"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-glass magnetic"
+                  >
+                    <span>GitHub Profile</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path
+                        d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                  <button type="button" class="btn btn-glass" id="copyEmailBtn">
+                    Copy Email
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="site-footer">
+            <p>© 2026 Gauri Shinde</p>
+            <p>Portfolio · UI/UX Design · Graphic Design</p>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <!-- Poster / Project Quick-View Modal -->
+    <div class="modal-backdrop" id="previewModal" aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+        <span class="card-eyebrow" id="modalCategory"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-subtitle" id="modalSubtitle"></p>
+        <p class="modal-description" id="modalDescription"></p>
+        <div class="modal-actions">
+          <a
+            href="#"
+            id="modalExternalLink"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-dark"
+          >
+            Open Full PDF / Prototype ↗
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js?v=4"></script>
+  </body>
+</html>
