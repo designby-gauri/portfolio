@@ -16,7 +16,7 @@ export const PROFILE = {
   email: "gourishinde1489@gmail.com",
   linkedin:
     "https://www.linkedin.com/in/gauri-shinde-a4165b3bb/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BePbmWckITOWXslKoIMGHaQ%3D%3D",
-  github: "https://github.com/gourishinde1489",
+  github: "https://github.com/designby-gauri",
   resumeUrl:
     "https://drive.google.com/file/d/1BnkyYU5kucV8uWCXF9-3oJoVfEhRkVwr/view?usp=sharing",
   snapshot: {
