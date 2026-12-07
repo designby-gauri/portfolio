@@ -7,6 +7,9 @@ import {
   CAPABILITIES,
   STRENGTHS,
   TOOLS,
+  EXPERIENCE,
+  EDUCATION,
+  CERTIFICATIONS,
 } from "./data.js";
 
 /* ==========================================================================
@@ -178,6 +181,35 @@ function renderResumeAndContact() {
         <strong>${t.name}</strong>
         <span>${t.role}</span>
       </div>`
+  ).join("");
+
+  document.getElementById("experienceList").innerHTML = EXPERIENCE.map(
+    (exp) => `
+      <div class="timeline-item">
+        <div class="timeline-item__head">
+          <strong>${exp.role}</strong>
+          <span class="timeline-item__period">${exp.period}</span>
+        </div>
+        <div class="timeline-item__sub">${exp.company}</div>
+        <ul class="timeline-points">
+          ${exp.points.map((pt) => `<li>${pt}</li>`).join("")}
+        </ul>
+      </div>`
+  ).join("");
+
+  document.getElementById("educationList").innerHTML = EDUCATION.map(
+    (edu) => `
+      <div class="timeline-item">
+        <div class="timeline-item__head">
+          <strong>${edu.degree}</strong>
+          <span class="timeline-item__period">${edu.period}</span>
+        </div>
+        <div class="timeline-item__sub">${edu.school}</div>
+      </div>`
+  ).join("");
+
+  document.getElementById("certList").innerHTML = CERTIFICATIONS.map(
+    (cert) => `<li>${cert}</li>`
   ).join("");
 
   const emailLink = document.getElementById("emailLink");

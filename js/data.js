@@ -7,18 +7,20 @@
 
 export const PROFILE = {
   name: "Gauri Shinde",
-  role: "UI/UX Designer",
-  tagline: "GAURI SHINDE · UI/UX DESIGNER",
+  role: "AI-Powered UI/UX Designer",
+  tagline: "GAURI SHINDE · AI-POWERED UI/UX DESIGNER",
   headlinePrefix: "UI/UX",
   headlineAccent: "Designer",
-  bio: "I’m Gauri Shinde, a UI/UX designer focused on thoughtful digital experiences, clear information architecture, and refined visual systems that make products feel intuitive, polished, and memorable.",
-  experience: "2+ Years of hands-on design experience",
+  bio: "AI-Powered UI/UX Designer with hands-on internship experience at VELOOP Rewards and Abhyaz. Currently pursuing a Diploma in AI & ML at Zeal Polytechnic, Pune—combining human-centered design, Figma, Canva, Framer, and AI tools to craft intuitive digital experiences.",
+  experience: "UI/UX Intern @ VELOOP Rewards & Abhyaz",
+  location: "Pune, Maharashtra, India",
+  phone: "+91 7507116746",
   email: "gourishinde1489@gmail.com",
   linkedin:
     "https://www.linkedin.com/in/gauri-shinde-a4165b3bb/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BePbmWckITOWXslKoIMGHaQ%3D%3D",
   github: "https://github.com/designby-gauri",
   resumeUrl:
-    "https://drive.google.com/file/d/1BnkyYU5kucV8uWCXF9-3oJoVfEhRkVwr/view?usp=sharing",
+    "https://drive.google.com/file/d/124_RMElo3my8cFF7Wj8VxMdUA8z9D7Od/view?usp=drive_link",
   snapshot: {
     summary:
       "A curated look at my interface design, website redesigns, case-study thinking, graphic campaigns, and visual direction.",
@@ -110,7 +112,7 @@ export const UIUX_PROJECTS = [
     links: [
       {
         label: "Visit SkillSwap Website",
-        url: "http://skillswapwebsitebygauri.localhost:5173/",
+        url: "https://skillswapwebsitebygauri.vercel.app",
         variant: "primary-light",
       },
     ],
@@ -202,9 +204,10 @@ export const CAPABILITIES = [
       "Clarity under complexity—connecting the brief, the audience, and the final expression.",
     skills: [
       "Problem Solving",
-      "Multitasking",
+      "User-Centered Design",
+      "AI Prompt Engineering",
+      "AI-Powered Design",
       "Creative Thinking",
-      "Attention to Detail",
       "Communication",
     ],
   },
@@ -253,4 +256,45 @@ export const TOOLS = [
   { name: "Canva", role: "Campaign & Social Graphics" },
   { name: "Framer", role: "Interactive Web & Motion" },
   { name: "AI Tools", role: "Rapid Ideation & Web Building" },
+];
+
+export const EXPERIENCE = [
+  {
+    role: "UI/UX Design Intern",
+    company: "VELOOP Rewards",
+    period: "Oct – Nov 2026",
+    points: [
+      "Designed responsive app interfaces, gamified badges, and premium reward experiences.",
+      "Developed interactive Figma prototypes with animations and user-focused design elements.",
+    ],
+  },
+  {
+    role: "UI/UX & Graphic Design Intern",
+    company: "Abhyaz",
+    period: "5 May – 23 July 2026",
+    points: [
+      "Designed UI layouts, graphic assets, and engaging digital content.",
+      "Redesigned website interfaces, enhancing visual consistency and user experience.",
+    ],
+  },
+];
+
+export const EDUCATION = [
+  {
+    degree: "Diploma in Artificial Intelligence & Machine Learning (AI & ML)",
+    school: "Zeal Polytechnic, Pune",
+    period: "Currently Pursuing (2026 – Present)",
+  },
+  {
+    degree: "Secondary School Certificate (SSC)",
+    school: "Completed",
+    period: "2026",
+  },
+];
+
+export const CERTIFICATIONS = [
+  "VELOOP Rewards – Internship Certificate | 2026",
+  "VELOOP Rewards – Letter of Recommendation (LOR) | 2026",
+  "TCS iON – AI Foundation",
+  "TD – UI/UX Design",
 ];
