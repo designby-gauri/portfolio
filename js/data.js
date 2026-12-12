@@ -12,7 +12,7 @@ export const PROFILE = {
   headlinePrefix: "UI/UX",
   headlineAccent: "Designer",
   bio: "AI-Powered UI/UX Designer with hands-on internship experience at VELOOP Rewards and Abhyaz. Currently pursuing a Diploma in AI & ML at Zeal Polytechnic, Pune—combining human-centered design, Figma, Canva, Framer, and AI tools to craft intuitive digital experiences.",
-  experience: "UI/UX Intern @ VELOOP Rewards & Abhyaz",
+  experience: "1+ Years of experience",
   location: "Pune, Maharashtra, India",
   phone: "+91 7507116746",
   email: "gourishinde1489@gmail.com",
